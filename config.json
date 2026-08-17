@@ -1,8 +1,8 @@
 {
   "default_from_address": "foo@example.com",
   "aws_mail_server":      "localhost",
-  "aws_mail_user":        "foor",
-  "aws_mail_pass":        "bar",
+  "aws_mail_user": "",
+  "aws_mail_pass": "",
   "default_ttl":          30,
   "logfile":              "/tmp/riemann.log",
   "emails":               {
@@ -10,6 +10,6 @@
     "bob":    "soo@dhjdhs.com",
     "alice":  "sjdh@s83jhd.com"
   },
-  "opsgenie_api_key":     "askldjaslkdjaskjaskldjaslkdjsakl"
+  "opsgenie_api_key": ""
 }
 
